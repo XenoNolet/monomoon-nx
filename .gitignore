@@ -1,0 +1,17 @@
+# Game data and release artifacts — never commit these.
+*.nro
+*.pck
+*.tmp
+/dist*/
+/dsadas/
+
+# Locally supplied build/runtime inputs.
+/control.nacp
+/tools/godot.switch.template_release.arm64.elf
+/tools/elf2nro.exe
+/tools/nacptool.exe
+
+# Generated splash and Python cache.
+/romfs/applet_splash.rgba.z
+__pycache__/
+*.pyc
