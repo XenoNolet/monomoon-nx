@@ -75,6 +75,7 @@ The release NRO was built from Godot 4.7.2 via [bavvswitch](https://github.com/b
 
 ## Credits
 
+- **XenoNolet** — Nintendo Switch port, packaging, and maintenance
 - [MONOMOON](https://store.steampowered.com/) — original game
 - [clankerlicious/monomoon-android-unofficial](https://github.com/clankerlicious/monomoon-android-unofficial) — GPL-3.0 patch sources
 - [Godot Engine](https://godotengine.org/)
